@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev Kumar | Graph Database Engineer</title>
+    <meta
+      name="description"
+      content="Dark portfolio for Dev Kumar focused on Neo4j, graph database engineering, Cypher tuning, graph hydration, GraphQL APIs, GDS algorithms, and graph-RAG agent systems."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;750;850;900&family=Space+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="signalCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span>DK</span>
+        <strong>Dev Kumar</strong>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#focus">Focus</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#profiles">Profiles</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-inner">
+          <p class="eyebrow reveal">Neo4j / Cypher / graph hydration / graph-RAG</p>
+          <h1 class="reveal">Knowledge graphs that stay <span id="dynamicText">queryable at scale.</span></h1>
+          <p class="hero-copy reveal">
+            I build graph platforms where data models, ingestion pipelines, Cypher plans,
+            APIs, and agent-facing retrieval all stay explainable under production load.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#experience">Experience</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+          <div class="hero-status reveal" aria-label="Graph engineering highlights">
+            <article class="status-row">
+              <span class="status-key">Graph Core</span>
+              <span>Neo4j, Cypher, schema, ontology, indexes</span>
+            </article>
+            <article class="status-row">
+              <span class="status-key">Hydration</span>
+              <span>Kafka, CDC, ETL/ELT, Snowflake, Databricks</span>
+            </article>
+            <article class="status-row">
+              <span class="status-key">Consumption</span>
+              <span>FastAPI, REST, GraphQL, A2A endpoints</span>
+            </article>
+            <article class="status-row">
+              <span class="status-key">Intelligence</span>
+              <span>GDS, graph-RAG, LangGraph, LLM tools</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="focus">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Focus</p>
+          <h2>Production graph platforms built from model to API, not just database tables with arrows.</h2>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="8">0</span>
+            <span class="metric-suffix">+ yrs</span>
+            <h3>Backend and data systems</h3>
+            <p>Distributed services, graph platforms, cloud data pipelines, and API layers delivered end to end.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="2">0</span>
+            <span class="metric-suffix">M+</span>
+            <h3>Events hydrated daily</h3>
+            <p>Kafka-driven graph updates with idempotent upserts, schema evolution, lineage, and freshness checks.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="60">0</span>
+            <span class="metric-suffix">%</span>
+            <h3>Query latency reduction</h3>
+            <p>Ontology design, label/property indexes, traversal-aware patterns, and Cypher tuning improved match queries.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="99">0</span>
+            <span class="metric-suffix">.9%</span>
+            <h3>Graph stack uptime</h3>
+            <p>CloudWatch, Prometheus/Grafana, structured tracing, and platform health dashboards supported production use.</p>
+          </article>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <span>01</span>
+            <h3>Ontology First</h3>
+            <p>Candidate, Job, Skill, Company, Recruiter, and Application relationships designed for traversal performance.</p>
+          </article>
+          <article class="focus-card reveal">
+            <span>02</span>
+            <h3>Hydration Discipline</h3>
+            <p>Kafka, CDC, REST/OData/webhook ingestion, idempotent MERGE semantics, and schema evolution handled deliberately.</p>
+          </article>
+          <article class="focus-card reveal">
+            <span>03</span>
+            <h3>Cypher That Explains Itself</h3>
+            <p>EXPLAIN/PROFILE, parameters, selective returns, indexes, and bounded traversals keep graph queries practical.</p>
+          </article>
+          <article class="focus-card reveal">
+            <span>04</span>
+            <h3>Agent-Ready APIs</h3>
+            <p>REST, GraphQL, A2A endpoints, graph-RAG context, and LangGraph orchestration expose graph facts safely.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section architecture-section" id="architecture">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Architecture Diagram</p>
+          <h2>Graph platform path from source systems to agent-grounded answers.</h2>
+          <p>
+            A practical graph map for the work I keep choosing: model the real relationships,
+            hydrate them continuously, and make every traversal accountable to production evidence.
+          </p>
+        </div>
+        <div class="diagram-panel reveal">
+          <svg class="graph-diagram" viewBox="0 0 1280 620" role="img" aria-labelledby="diagramTitle diagramDesc">
+            <title id="diagramTitle">Production Neo4j knowledge graph architecture diagram</title>
+            <desc id="diagramDesc">Source systems stream events through Kafka and ETL into Neo4j, where Cypher tuning, GDS algorithms, REST and GraphQL APIs, and graph-RAG agents consume graph context.</desc>
+            <defs>
+              <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+                <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                <feMerge>
+                  <feMergeNode in="blur"></feMergeNode>
+                  <feMergeNode in="SourceGraphic"></feMergeNode>
+                </feMerge>
+              </filter>
+              <linearGradient id="pathGradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#24e7d5"></stop>
+                <stop offset="22%" stop-color="#f4c84f"></stop>
+                <stop offset="48%" stop-color="#79e28a"></stop>
+                <stop offset="74%" stop-color="#7da8ff"></stop>
+                <stop offset="100%" stop-color="#ff6f9f"></stop>
+              </linearGradient>
+            </defs>
+
+            <path class="flow flow-main" d="M112 232 C230 122, 380 130, 500 210 C612 286, 730 300, 850 226 C968 154, 1086 170, 1176 250"></path>
+            <path class="flow flow-lower" d="M304 404 C448 534, 680 540, 826 430 C926 354, 1008 342, 1130 402"></path>
+            <path class="flow flow-risk" d="M396 160 C532 72, 690 94, 820 176 C924 240, 994 238, 1088 198"></path>
+            <path class="flow flow-release" d="M1060 468 C910 554, 684 562, 518 498"></path>
+
+            <g class="node node-a">
+              <rect x="50" y="184" width="230" height="142" rx="8"></rect>
+              <text x="165" y="244" text-anchor="middle" class="node-title">Source systems</text>
+              <text x="165" y="284" text-anchor="middle" class="node-meta">ATS | HRIS | webhooks</text>
+            </g>
+
+            <g class="node node-b">
+              <rect x="326" y="110" width="264" height="144" rx="8"></rect>
+              <text x="458" y="170" text-anchor="middle" class="node-title">Hydration layer</text>
+              <text x="458" y="210" text-anchor="middle" class="node-meta">Kafka | CDC | ETL</text>
+            </g>
+
+            <g class="node node-c">
+              <rect x="654" y="222" width="284" height="150" rx="8"></rect>
+              <text x="796" y="282" text-anchor="middle" class="node-title">Neo4j core</text>
+              <text x="796" y="324" text-anchor="middle" class="node-meta">Cypher | indexes | GDS</text>
+            </g>
+
+            <g class="node node-d">
+              <rect x="1008" y="188" width="226" height="138" rx="8"></rect>
+              <text x="1121" y="246" text-anchor="middle" class="node-title">API surface</text>
+              <text x="1121" y="286" text-anchor="middle" class="node-meta">REST | GraphQL | A2A</text>
+            </g>
+
+            <g class="node node-e">
+              <rect x="914" y="408" width="270" height="134" rx="8"></rect>
+              <text x="1049" y="462" text-anchor="middle" class="node-title">Graph health</text>
+              <text x="1049" y="498" text-anchor="middle" class="node-meta">CloudWatch | OTel</text>
+              <text x="1049" y="524" text-anchor="middle" class="node-meta">Prometheus | Grafana</text>
+            </g>
+
+            <g class="node node-f">
+              <rect x="326" y="414" width="420" height="126" rx="8"></rect>
+              <text x="356" y="456" class="callout-label">WORK I KEEP CHOOSING</text>
+              <text x="356" y="490" class="callout-main">make relationships queryable</text>
+              <text x="356" y="520" class="callout-main muted-line">before the answer reaches an agent</text>
+            </g>
+
+            <g class="mini-node">
+              <rect x="748" y="82" width="238" height="92" rx="8"></rect>
+              <text x="867" y="120" text-anchor="middle">Graph-RAG</text>
+              <text x="867" y="150" text-anchor="middle">LangGraph | context</text>
+            </g>
+          </svg>
+
+          <div class="mobile-flow" aria-label="Production Neo4j knowledge graph architecture">
+            <article class="mobile-flow-card accent-teal">
+              <h3>Source systems</h3>
+              <p>ATS | HRIS | webhooks</p>
+            </article>
+            <article class="mobile-flow-card accent-gold">
+              <h3>Hydration layer</h3>
+              <p>Kafka | CDC | ETL</p>
+            </article>
+            <article class="mobile-flow-card accent-green">
+              <h3>Neo4j core</h3>
+              <p>Cypher | indexes | GDS</p>
+            </article>
+            <article class="mobile-flow-card accent-pink">
+              <h3>API surface</h3>
+              <p>REST | GraphQL | A2A</p>
+            </article>
+            <article class="mobile-flow-card accent-blue">
+              <h3>Graph health</h3>
+              <p>CloudWatch | OTel | Grafana</p>
+            </article>
+            <article class="mobile-flow-card mobile-callout">
+              <span>WORK I KEEP CHOOSING</span>
+              <h3>make relationships queryable before the answer reaches an agent</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Neo4j schema design, graph hydration, API layers, graph-RAG, and production observability.</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Mar 2025 - Present</span>
+              <span>Chicago, IL</span>
+            </div>
+            <div class="experience-body">
+              <h3>Sprouts AI</h3>
+              <p class="experience-title">Software Engineer (Graph / Backend)</p>
+              <ul>
+                <li>Architected a production Neo4j knowledge graph on AWS modeling Candidate, Job, Skill, Company, Recruiter, and Application nodes with HAS_SKILL, REQUIRES_SKILL, APPLIED_TO, and WORKED_AT relationships - designing the ontology and schema for traversal performance, cutting candidate-to-job match query latency by 60%.</li>
+                <li>Designed and operated Kafka-driven ETL/ELT hydration pipelines ingesting from ATS, HRIS, and recruiter source systems into Neo4j, processing 2M+ events/day with idempotent upserts, schema evolution, and data-lineage governance - keeping the graph fresh within a 5-minute SLA.</li>
+                <li>Built REST and GraphQL APIs on FastAPI plus A2A endpoints exposing graph queries to LangGraph agent orchestration, enabling graph-RAG retrieval that grounded LLM responses in Neo4j context - boosting recommendation accuracy 35% and reducing hallucinations on recruiter Q&A by 40%.</li>
+                <li>Tuned Cypher with EXPLAIN/PROFILE and applied Neo4j GDS - Node Similarity, PageRank, Louvain - for skill-cluster community detection and influencer ranking; sustained 99.9% uptime with CloudWatch + Prometheus/Grafana observability and structured tracing across the graph stack.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <span>Chicago, IL</span>
+            </div>
+            <div class="experience-body">
+              <h3>Resilience Inc</h3>
+              <p class="experience-title">Software Engineer (Backend / Data)</p>
+              <ul>
+                <li>Built ETL/ELT pipelines on Azure Databricks (PySpark, Delta Lake) and Snowflake (Snowpipe, Streams, Tasks) hydrating analytics and graph-adjacent data stores from Shopify, BigCommerce, and WooCommerce webhooks - supporting 500K+ monthly events with end-to-end data lineage and governance.</li>
+                <li>Developed REST + GraphQL backend services in Python and Node.js on AWS (EC2, EKS, S3, VPC, IAM), exposing knowledge-graph-style relationships across courses, learners, and skills for the EdTech platform serving 5K+ daily users.</li>
+                <li>Integrated MCP servers and LangGraph agentic workflows into the platform, prototyping graph-RAG retrieval over course/skill ontologies for personalized learning paths and presenting platform changes to business stakeholders with clear status reporting and capacity planning.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Apr 2018 - Aug 2023</span>
+            </div>
+            <div class="experience-body">
+              <h3>Tata Steel</h3>
+              <p class="experience-title">Software Engineer (Backend / Data Integration)</p>
+              <ul>
+                <li>Engineered Java/Spring Boot microservices and Kafka event streams integrating SAP MM, transportation, and dispatch source systems - designing schemas and ETL workflows for raw-material and finished-steel logistics data, cutting manual reconciliation by 60% across 40K+ users at 99.99% uptime.</li>
+                <li>Led a 12-person engineering team on platform roadmap, capacity planning, and PoC evaluations - coordinating with business stakeholders through Agile SDLC with clear written/verbal communication, expectation management, and data governance practices for enterprise systems.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Graph-RAG patterns, streaming hydration, recommendation systems, and platform fundamentals.</h2>
+          <p>Demo and source links are separated whenever a live demo exists.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <h3>AskMyStore</h3>
+            <p>Agentic retail assistant on LangGraph with retrieval-augmented generation over product catalogs.</p>
+            <div class="tags">LangGraph | RAG | Agent APIs</div>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>LangChain Chat with Search</h3>
+            <p>Streamlit AI agent using LangChain and Groq with zero-shot tool-calling for web/Wikipedia retrieval.</p>
+            <div class="tags">Python | LangChain | Tool Calling</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Kafka streaming ETL pipeline on AWS demonstrating event-driven hydration, throughput, and observability.</p>
+            <div class="tags">Kafka | AWS | ETL</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>TradeSentinel</h3>
+            <p>Market-aware trading dashboard focused on signal visibility, portfolio state, and active monitoring workflows.</p>
+            <div class="tags">Trading | Dashboard | Signals</div>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-latency C++ feed handler implementing packet parsing, sequence gap detection, and order-book state.</p>
+            <div class="tags">C++ | Market Data | Systems</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>IEEE Movie Recommendation Study</h3>
+            <p>Published recommendation-system comparison covering collaborative filtering, content features, and hybrid models.</p>
+            <div class="tags">IEEE | Recommendations | ML</div>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>EXPOS</h3>
+            <p>Experimental operating-system work covering process, memory, file-system, and execution concepts.</p>
+            <div class="tags">Operating Systems | Kernel | C</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>Character Device Driver</h3>
+            <p>Linux character-device driver implementation focused on kernel module behavior and device I/O basics.</p>
+            <div class="tags">Linux | Kernel Module | C</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>STRANGERS</h3>
+            <p>Full-featured social platform with anonymous chat, post/like/comment workflows, and follow graph.</p>
+            <div class="tags">MERN | Relationships | Scale</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>16-Bit RISC Processor</h3>
+            <p>Computer architecture lab project covering datapath design, instruction execution, and digital logic fundamentals.</p>
+            <div class="tags">Computer Architecture | Verilog | RISC</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <h3>Pitch Perfect</h3>
+            <p>iOS app project exploring audio capture, playback effects, and mobile application structure.</p>
+            <div class="tags">iOS | Swift | Audio</div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Technical Range</p>
+          <h2>Stack I use to make graph platforms dependable.</h2>
+        </div>
+        <div class="skill-cloud reveal" aria-label="Technical skills">
+          <span>Neo4j</span>
+          <span>Cypher</span>
+          <span>EXPLAIN/PROFILE</span>
+          <span>Graph Schema</span>
+          <span>Knowledge Graphs</span>
+          <span>Ontology Design</span>
+          <span>Label + Property Indexes</span>
+          <span>Neo4j GDS</span>
+          <span>Node Similarity</span>
+          <span>PageRank</span>
+          <span>Louvain</span>
+          <span>Python Driver</span>
+          <span>Java Driver</span>
+          <span>Kafka</span>
+          <span>CDC</span>
+          <span>Snowflake</span>
+          <span>dbt</span>
+          <span>Airflow</span>
+          <span>Databricks</span>
+          <span>PySpark</span>
+          <span>Delta Lake</span>
+          <span>FastAPI</span>
+          <span>GraphQL</span>
+          <span>REST</span>
+          <span>A2A Endpoints</span>
+          <span>LangGraph</span>
+          <span>LangChain</span>
+          <span>Graph-RAG</span>
+          <span>AWS</span>
+          <span>EKS</span>
+          <span>CloudWatch</span>
+          <span>Prometheus/Grafana</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="profiles">
+      <div>
+        <p class="eyebrow">Profiles</p>
+        <h2>Dev Kumar</h2>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
